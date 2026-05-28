@@ -1,0 +1,13 @@
+client_id,client_code,client_name,industry,relationship_manager,onboarding_date,status
+1001,CLT001,Harbor Retail Group,Home Services,Nina Carter,2021-09-30,ACTIVE
+1002,CLT002,Summit Wellness Partners,Education,Priya Menon,2023-03-03,ACTIVE
+1003,CLT003,Northstar Hospitality,Education,Luis Romero,2021-10-03,ACTIVE
+1004,CLT004,Cedar Health Clinics,Automotive,Marcus Lee,2023-06-22,ACTIVE
+1005,CLT005,Blue Ridge Outfitters,Fitness,Daniel Brooks,2022-11-04,ACTIVE
+1006,CLT006,Metro Auto Care,Fitness,Marcus Lee,2023-12-24,ACTIVE
+1007,CLT007,Juniper Learning Centers,Home Services,Nina Carter,2022-07-23,ACTIVE
+1008,CLT008,Lakeside Home Services,Healthcare,Amara Shah,2024-02-02,ACTIVE
+1009,CLT009,Prairie Market Co,Hospitality,Priya Menon,2023-06-13,ACTIVE
+1010,CLT010,Redwood Fitness,Hospitality,Daniel Brooks,2024-03-26,ACTIVE
+1011,CLT011,Silverline Software,Education,Daniel Brooks,2022-02-08,ACTIVE
+1012,CLT012,Beacon Restaurant Group,Home Services,Priya Menon,2023-08-17,ACTIVE

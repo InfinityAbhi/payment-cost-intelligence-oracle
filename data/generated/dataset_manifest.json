@@ -1,0 +1,26 @@
+{
+  "generated_at": "2026-05-28T16:21:34.598862+00:00",
+  "seed": 680,
+  "output_dir": "/Users/abhishekvijaybote/Documents/resume project/payment-cost-intelligence-oracle/data/generated",
+  "requested_transactions": 150000,
+  "client_count": 12,
+  "location_count": 120,
+  "fee_tier_count": 96,
+  "counts": {
+    "payment_transactions": 150000,
+    "fee_details": 448215,
+    "chargebacks": 956,
+    "duplicate_transaction_rows": 529,
+    "missing_fee_transactions": 595,
+    "fee_anomaly_transactions": 1462,
+    "invalid_amount_transactions": 69
+  },
+  "date_range": {
+    "start": "2025-01-01",
+    "end": "2026-04-30"
+  },
+  "notes": [
+    "Duplicate transaction rows intentionally reuse the same natural transaction key with a new load surrogate key.",
+    "Missing fee transactions and fee-rate anomalies are intentional so validation has realistic exceptions."
+  ]
+}

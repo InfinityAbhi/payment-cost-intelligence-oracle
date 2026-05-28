@@ -1,0 +1,121 @@
+location_id,client_id,location_code,location_name,mcc_code,mcc_description,city,state_code,region,open_date,status
+200001,1001,CLT001-LOC001,Harbor Retail Group - Tampa 1,5812,Restaurants,Tampa,FL,Southeast,2023-01-11,ACTIVE
+200002,1001,CLT001-LOC002,Harbor Retail Group - Austin 2,7372,Software Services,Austin,TX,South,2021-11-01,ACTIVE
+200003,1001,CLT001-LOC003,Harbor Retail Group - Austin 3,7299,Personal Services,Austin,TX,South,2023-10-29,ACTIVE
+200004,1001,CLT001-LOC004,Harbor Retail Group - New York 4,5941,Sporting Goods,New York,NY,Northeast,2021-10-07,ACTIVE
+200005,1001,CLT001-LOC005,Harbor Retail Group - Tampa 5,5411,Grocery Stores,Tampa,FL,Southeast,2020-12-09,ACTIVE
+200006,1001,CLT001-LOC006,Harbor Retail Group - Charlotte 6,7538,Automotive Service,Charlotte,NC,Southeast,2022-02-19,ACTIVE
+200007,1001,CLT001-LOC007,Harbor Retail Group - New York 7,7538,Automotive Service,New York,NY,Northeast,2021-07-23,ACTIVE
+200008,1001,CLT001-LOC008,Harbor Retail Group - Columbus 8,7372,Software Services,Columbus,OH,Midwest,2020-01-04,ACTIVE
+200009,1001,CLT001-LOC009,Harbor Retail Group - Phoenix 9,7372,Software Services,Phoenix,AZ,West,2023-05-11,ACTIVE
+200010,1001,CLT001-LOC010,Harbor Retail Group - Charlotte 10,7372,Software Services,Charlotte,NC,Southeast,2020-05-21,ACTIVE
+200011,1002,CLT002-LOC001,Summit Wellness Partners - Columbus 1,5812,Restaurants,Columbus,OH,Midwest,2022-05-07,ACTIVE
+200012,1002,CLT002-LOC002,Summit Wellness Partners - Tampa 2,7538,Automotive Service,Tampa,FL,Southeast,2022-04-17,ACTIVE
+200013,1002,CLT002-LOC003,Summit Wellness Partners - Dallas 3,5411,Grocery Stores,Dallas,TX,South,2021-02-21,ACTIVE
+200014,1002,CLT002-LOC004,Summit Wellness Partners - Columbus 4,5941,Sporting Goods,Columbus,OH,Midwest,2022-07-05,ACTIVE
+200015,1002,CLT002-LOC005,Summit Wellness Partners - Atlanta 5,5941,Sporting Goods,Atlanta,GA,Southeast,2021-09-24,ACTIVE
+200016,1002,CLT002-LOC006,Summit Wellness Partners - Chicago 6,5411,Grocery Stores,Chicago,IL,Midwest,2022-06-03,ACTIVE
+200017,1002,CLT002-LOC007,Summit Wellness Partners - Columbus 7,5411,Grocery Stores,Columbus,OH,Midwest,2020-05-03,ACTIVE
+200018,1002,CLT002-LOC008,Summit Wellness Partners - Columbus 8,7011,Hotels,Columbus,OH,Midwest,2021-07-04,ACTIVE
+200019,1002,CLT002-LOC009,Summit Wellness Partners - Atlanta 9,5812,Restaurants,Atlanta,GA,Southeast,2023-10-20,ACTIVE
+200020,1002,CLT002-LOC010,Summit Wellness Partners - Dallas 10,7299,Personal Services,Dallas,TX,South,2021-10-22,ACTIVE
+200021,1003,CLT003-LOC001,Northstar Hospitality - New York 1,5812,Restaurants,New York,NY,Northeast,2021-03-28,ACTIVE
+200022,1003,CLT003-LOC002,Northstar Hospitality - New York 2,7011,Hotels,New York,NY,Northeast,2021-03-27,ACTIVE
+200023,1003,CLT003-LOC003,Northstar Hospitality - Atlanta 3,5941,Sporting Goods,Atlanta,GA,Southeast,2022-07-13,ACTIVE
+200024,1003,CLT003-LOC004,Northstar Hospitality - Boston 4,7299,Personal Services,Boston,MA,Northeast,2023-10-27,ACTIVE
+200025,1003,CLT003-LOC005,Northstar Hospitality - Denver 5,7299,Personal Services,Denver,CO,West,2021-09-19,ACTIVE
+200026,1003,CLT003-LOC006,Northstar Hospitality - New York 6,8099,Medical Services,New York,NY,Northeast,2022-06-15,ACTIVE
+200027,1003,CLT003-LOC007,Northstar Hospitality - Boston 7,7538,Automotive Service,Boston,MA,Northeast,2023-09-05,ACTIVE
+200028,1003,CLT003-LOC008,Northstar Hospitality - Chicago 8,7538,Automotive Service,Chicago,IL,Midwest,2022-02-08,ACTIVE
+200029,1003,CLT003-LOC009,Northstar Hospitality - Phoenix 9,8099,Medical Services,Phoenix,AZ,West,2021-03-13,ACTIVE
+200030,1003,CLT003-LOC010,Northstar Hospitality - Denver 10,7372,Software Services,Denver,CO,West,2020-11-29,ACTIVE
+200031,1004,CLT004-LOC001,Cedar Health Clinics - Austin 1,8099,Medical Services,Austin,TX,South,2022-09-15,ACTIVE
+200032,1004,CLT004-LOC002,Cedar Health Clinics - Phoenix 2,7011,Hotels,Phoenix,AZ,West,2023-12-22,ACTIVE
+200033,1004,CLT004-LOC003,Cedar Health Clinics - Columbus 3,5411,Grocery Stores,Columbus,OH,Midwest,2023-06-20,ACTIVE
+200034,1004,CLT004-LOC004,Cedar Health Clinics - Charlotte 4,5812,Restaurants,Charlotte,NC,Southeast,2023-08-05,ACTIVE
+200035,1004,CLT004-LOC005,Cedar Health Clinics - Tampa 5,7299,Personal Services,Tampa,FL,Southeast,2022-11-28,ACTIVE
+200036,1004,CLT004-LOC006,Cedar Health Clinics - Denver 6,7372,Software Services,Denver,CO,West,2023-04-30,ACTIVE
+200037,1004,CLT004-LOC007,Cedar Health Clinics - Tampa 7,7299,Personal Services,Tampa,FL,Southeast,2023-07-28,ACTIVE
+200038,1004,CLT004-LOC008,Cedar Health Clinics - Phoenix 8,7372,Software Services,Phoenix,AZ,West,2020-01-23,ACTIVE
+200039,1004,CLT004-LOC009,Cedar Health Clinics - Tampa 9,7372,Software Services,Tampa,FL,Southeast,2021-10-30,ACTIVE
+200040,1004,CLT004-LOC010,Cedar Health Clinics - Seattle 10,7011,Hotels,Seattle,WA,West,2022-02-27,ACTIVE
+200041,1005,CLT005-LOC001,Blue Ridge Outfitters - Phoenix 1,7011,Hotels,Phoenix,AZ,West,2020-09-21,ACTIVE
+200042,1005,CLT005-LOC002,Blue Ridge Outfitters - Chicago 2,5941,Sporting Goods,Chicago,IL,Midwest,2022-07-12,ACTIVE
+200043,1005,CLT005-LOC003,Blue Ridge Outfitters - Atlanta 3,7538,Automotive Service,Atlanta,GA,Southeast,2022-05-03,ACTIVE
+200044,1005,CLT005-LOC004,Blue Ridge Outfitters - Phoenix 4,5941,Sporting Goods,Phoenix,AZ,West,2023-05-27,ACTIVE
+200045,1005,CLT005-LOC005,Blue Ridge Outfitters - New York 5,5941,Sporting Goods,New York,NY,Northeast,2023-04-23,ACTIVE
+200046,1005,CLT005-LOC006,Blue Ridge Outfitters - Columbus 6,7299,Personal Services,Columbus,OH,Midwest,2021-03-16,ACTIVE
+200047,1005,CLT005-LOC007,Blue Ridge Outfitters - Tampa 7,7011,Hotels,Tampa,FL,Southeast,2020-07-24,ACTIVE
+200048,1005,CLT005-LOC008,Blue Ridge Outfitters - Tampa 8,8099,Medical Services,Tampa,FL,Southeast,2022-09-02,ACTIVE
+200049,1005,CLT005-LOC009,Blue Ridge Outfitters - Columbus 9,5941,Sporting Goods,Columbus,OH,Midwest,2020-07-13,ACTIVE
+200050,1005,CLT005-LOC010,Blue Ridge Outfitters - Dallas 10,7011,Hotels,Dallas,TX,South,2022-02-27,ACTIVE
+200051,1006,CLT006-LOC001,Metro Auto Care - Seattle 1,5812,Restaurants,Seattle,WA,West,2020-07-14,ACTIVE
+200052,1006,CLT006-LOC002,Metro Auto Care - Denver 2,8099,Medical Services,Denver,CO,West,2021-08-14,ACTIVE
+200053,1006,CLT006-LOC003,Metro Auto Care - Dallas 3,7538,Automotive Service,Dallas,TX,South,2023-08-18,ACTIVE
+200054,1006,CLT006-LOC004,Metro Auto Care - Phoenix 4,7372,Software Services,Phoenix,AZ,West,2022-09-14,ACTIVE
+200055,1006,CLT006-LOC005,Metro Auto Care - Denver 5,5941,Sporting Goods,Denver,CO,West,2023-10-05,ACTIVE
+200056,1006,CLT006-LOC006,Metro Auto Care - Chicago 6,5941,Sporting Goods,Chicago,IL,Midwest,2020-08-12,ACTIVE
+200057,1006,CLT006-LOC007,Metro Auto Care - Denver 7,7372,Software Services,Denver,CO,West,2022-02-12,ACTIVE
+200058,1006,CLT006-LOC008,Metro Auto Care - Phoenix 8,8099,Medical Services,Phoenix,AZ,West,2020-12-11,ACTIVE
+200059,1006,CLT006-LOC009,Metro Auto Care - Phoenix 9,8099,Medical Services,Phoenix,AZ,West,2021-02-24,ACTIVE
+200060,1006,CLT006-LOC010,Metro Auto Care - Tampa 10,7299,Personal Services,Tampa,FL,Southeast,2020-02-12,ACTIVE
+200061,1007,CLT007-LOC001,Juniper Learning Centers - Seattle 1,7372,Software Services,Seattle,WA,West,2020-03-15,ACTIVE
+200062,1007,CLT007-LOC002,Juniper Learning Centers - Atlanta 2,7299,Personal Services,Atlanta,GA,Southeast,2020-07-06,ACTIVE
+200063,1007,CLT007-LOC003,Juniper Learning Centers - Seattle 3,5941,Sporting Goods,Seattle,WA,West,2021-06-25,ACTIVE
+200064,1007,CLT007-LOC004,Juniper Learning Centers - Phoenix 4,5941,Sporting Goods,Phoenix,AZ,West,2023-05-11,ACTIVE
+200065,1007,CLT007-LOC005,Juniper Learning Centers - Austin 5,8099,Medical Services,Austin,TX,South,2020-11-24,ACTIVE
+200066,1007,CLT007-LOC006,Juniper Learning Centers - Boston 6,7538,Automotive Service,Boston,MA,Northeast,2021-02-21,ACTIVE
+200067,1007,CLT007-LOC007,Juniper Learning Centers - Boston 7,7011,Hotels,Boston,MA,Northeast,2022-08-15,ACTIVE
+200068,1007,CLT007-LOC008,Juniper Learning Centers - Austin 8,5411,Grocery Stores,Austin,TX,South,2024-01-22,ACTIVE
+200069,1007,CLT007-LOC009,Juniper Learning Centers - Chicago 9,7011,Hotels,Chicago,IL,Midwest,2022-11-15,ACTIVE
+200070,1007,CLT007-LOC010,Juniper Learning Centers - Dallas 10,7538,Automotive Service,Dallas,TX,South,2023-01-28,ACTIVE
+200071,1008,CLT008-LOC001,Lakeside Home Services - Tampa 1,7538,Automotive Service,Tampa,FL,Southeast,2021-08-31,ACTIVE
+200072,1008,CLT008-LOC002,Lakeside Home Services - Austin 2,7011,Hotels,Austin,TX,South,2020-07-11,ACTIVE
+200073,1008,CLT008-LOC003,Lakeside Home Services - Denver 3,5812,Restaurants,Denver,CO,West,2022-06-09,ACTIVE
+200074,1008,CLT008-LOC004,Lakeside Home Services - Seattle 4,7299,Personal Services,Seattle,WA,West,2022-09-04,ACTIVE
+200075,1008,CLT008-LOC005,Lakeside Home Services - Tampa 5,5941,Sporting Goods,Tampa,FL,Southeast,2023-06-07,ACTIVE
+200076,1008,CLT008-LOC006,Lakeside Home Services - Tampa 6,5812,Restaurants,Tampa,FL,Southeast,2020-06-27,ACTIVE
+200077,1008,CLT008-LOC007,Lakeside Home Services - Chicago 7,5812,Restaurants,Chicago,IL,Midwest,2020-10-04,ACTIVE
+200078,1008,CLT008-LOC008,Lakeside Home Services - Phoenix 8,7538,Automotive Service,Phoenix,AZ,West,2020-08-11,ACTIVE
+200079,1008,CLT008-LOC009,Lakeside Home Services - Austin 9,7372,Software Services,Austin,TX,South,2021-04-13,ACTIVE
+200080,1008,CLT008-LOC010,Lakeside Home Services - Boston 10,5411,Grocery Stores,Boston,MA,Northeast,2020-08-23,ACTIVE
+200081,1009,CLT009-LOC001,Prairie Market Co - New York 1,7299,Personal Services,New York,NY,Northeast,2023-02-08,ACTIVE
+200082,1009,CLT009-LOC002,Prairie Market Co - Boston 2,5812,Restaurants,Boston,MA,Northeast,2021-04-23,ACTIVE
+200083,1009,CLT009-LOC003,Prairie Market Co - New York 3,7538,Automotive Service,New York,NY,Northeast,2023-04-08,ACTIVE
+200084,1009,CLT009-LOC004,Prairie Market Co - Tampa 4,7538,Automotive Service,Tampa,FL,Southeast,2020-06-06,ACTIVE
+200085,1009,CLT009-LOC005,Prairie Market Co - Tampa 5,5941,Sporting Goods,Tampa,FL,Southeast,2020-12-07,ACTIVE
+200086,1009,CLT009-LOC006,Prairie Market Co - Boston 6,7372,Software Services,Boston,MA,Northeast,2021-09-05,ACTIVE
+200087,1009,CLT009-LOC007,Prairie Market Co - Charlotte 7,5941,Sporting Goods,Charlotte,NC,Southeast,2020-04-20,ACTIVE
+200088,1009,CLT009-LOC008,Prairie Market Co - Phoenix 8,7538,Automotive Service,Phoenix,AZ,West,2024-01-12,ACTIVE
+200089,1009,CLT009-LOC009,Prairie Market Co - Seattle 9,8099,Medical Services,Seattle,WA,West,2022-04-23,ACTIVE
+200090,1009,CLT009-LOC010,Prairie Market Co - Dallas 10,7372,Software Services,Dallas,TX,South,2020-09-26,ACTIVE
+200091,1010,CLT010-LOC001,Redwood Fitness - Denver 1,7299,Personal Services,Denver,CO,West,2023-01-19,ACTIVE
+200092,1010,CLT010-LOC002,Redwood Fitness - Tampa 2,7372,Software Services,Tampa,FL,Southeast,2020-02-13,ACTIVE
+200093,1010,CLT010-LOC003,Redwood Fitness - Chicago 3,7372,Software Services,Chicago,IL,Midwest,2021-10-05,ACTIVE
+200094,1010,CLT010-LOC004,Redwood Fitness - Chicago 4,5941,Sporting Goods,Chicago,IL,Midwest,2022-03-02,ACTIVE
+200095,1010,CLT010-LOC005,Redwood Fitness - Denver 5,7372,Software Services,Denver,CO,West,2022-09-23,ACTIVE
+200096,1010,CLT010-LOC006,Redwood Fitness - New York 6,8099,Medical Services,New York,NY,Northeast,2023-10-21,ACTIVE
+200097,1010,CLT010-LOC007,Redwood Fitness - Charlotte 7,7372,Software Services,Charlotte,NC,Southeast,2020-05-16,ACTIVE
+200098,1010,CLT010-LOC008,Redwood Fitness - Denver 8,5411,Grocery Stores,Denver,CO,West,2022-01-10,ACTIVE
+200099,1010,CLT010-LOC009,Redwood Fitness - Charlotte 9,7372,Software Services,Charlotte,NC,Southeast,2024-01-08,ACTIVE
+200100,1010,CLT010-LOC010,Redwood Fitness - Phoenix 10,7011,Hotels,Phoenix,AZ,West,2021-01-14,ACTIVE
+200101,1011,CLT011-LOC001,Silverline Software - Charlotte 1,7299,Personal Services,Charlotte,NC,Southeast,2021-03-04,ACTIVE
+200102,1011,CLT011-LOC002,Silverline Software - Dallas 2,5941,Sporting Goods,Dallas,TX,South,2021-10-27,ACTIVE
+200103,1011,CLT011-LOC003,Silverline Software - Boston 3,7299,Personal Services,Boston,MA,Northeast,2022-08-07,ACTIVE
+200104,1011,CLT011-LOC004,Silverline Software - Austin 4,5812,Restaurants,Austin,TX,South,2022-07-31,ACTIVE
+200105,1011,CLT011-LOC005,Silverline Software - Chicago 5,7538,Automotive Service,Chicago,IL,Midwest,2021-03-20,ACTIVE
+200106,1011,CLT011-LOC006,Silverline Software - Denver 6,5411,Grocery Stores,Denver,CO,West,2020-05-03,ACTIVE
+200107,1011,CLT011-LOC007,Silverline Software - New York 7,7538,Automotive Service,New York,NY,Northeast,2020-05-29,ACTIVE
+200108,1011,CLT011-LOC008,Silverline Software - Seattle 8,7538,Automotive Service,Seattle,WA,West,2022-11-13,ACTIVE
+200109,1011,CLT011-LOC009,Silverline Software - Tampa 9,7538,Automotive Service,Tampa,FL,Southeast,2022-10-18,ACTIVE
+200110,1011,CLT011-LOC010,Silverline Software - New York 10,5941,Sporting Goods,New York,NY,Northeast,2020-12-02,ACTIVE
+200111,1012,CLT012-LOC001,Beacon Restaurant Group - Phoenix 1,7372,Software Services,Phoenix,AZ,West,2022-11-23,ACTIVE
+200112,1012,CLT012-LOC002,Beacon Restaurant Group - Chicago 2,5941,Sporting Goods,Chicago,IL,Midwest,2021-12-29,ACTIVE
+200113,1012,CLT012-LOC003,Beacon Restaurant Group - Denver 3,7011,Hotels,Denver,CO,West,2022-09-18,ACTIVE
+200114,1012,CLT012-LOC004,Beacon Restaurant Group - Denver 4,7372,Software Services,Denver,CO,West,2023-12-17,ACTIVE
+200115,1012,CLT012-LOC005,Beacon Restaurant Group - Columbus 5,7299,Personal Services,Columbus,OH,Midwest,2024-01-09,ACTIVE
+200116,1012,CLT012-LOC006,Beacon Restaurant Group - New York 6,5812,Restaurants,New York,NY,Northeast,2023-11-14,ACTIVE
+200117,1012,CLT012-LOC007,Beacon Restaurant Group - Phoenix 7,5812,Restaurants,Phoenix,AZ,West,2021-08-19,ACTIVE
+200118,1012,CLT012-LOC008,Beacon Restaurant Group - Seattle 8,7538,Automotive Service,Seattle,WA,West,2023-06-27,ACTIVE
+200119,1012,CLT012-LOC009,Beacon Restaurant Group - Atlanta 9,7538,Automotive Service,Atlanta,GA,Southeast,2023-06-13,ACTIVE
+200120,1012,CLT012-LOC010,Beacon Restaurant Group - New York 10,7011,Hotels,New York,NY,Northeast,2020-05-24,ACTIVE

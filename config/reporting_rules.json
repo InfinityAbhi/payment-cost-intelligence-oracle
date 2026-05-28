@@ -1,0 +1,39 @@
+{
+  "report_name": "Monthly Payment Cost Report",
+  "cadences": ["DAILY", "WEEKLY", "MONTHLY"],
+  "default_currency": "USD",
+  "settled_statuses": ["SETTLED"],
+  "validation_rules": {
+    "duplicate_transaction_key": {
+      "severity": "HIGH",
+      "description": "Same client, location, transaction natural key, timestamp, and amount appears more than once."
+    },
+    "missing_fee_detail": {
+      "severity": "HIGH",
+      "description": "A settled transaction has no fee detail rows."
+    },
+    "fee_component_out_of_range": {
+      "severity": "MEDIUM",
+      "description": "A fee component rate is outside the expected low/high range for its fee tier."
+    },
+    "effective_fee_rate_out_of_band": {
+      "severity": "MEDIUM",
+      "low_pct": 0.3,
+      "high_pct": 6.0,
+      "description": "Total transaction fee divided by transaction amount is outside expected management-reporting thresholds."
+    },
+    "negative_or_zero_transaction_amount": {
+      "severity": "HIGH",
+      "description": "A transaction amount is zero or negative and should not flow into standard settled-volume reporting."
+    }
+  },
+  "functional_requirements": [
+    "Show total transactions, processed volume, total fees, effective fee rate, and average ticket size.",
+    "Allow drill-down from client to merchant location to transaction and fee detail.",
+    "Break fees down by card network, card type, fee component, merchant category, and month.",
+    "Flag duplicates, missing fees, and fee-rate anomalies before client delivery.",
+    "Support monthly recurring reports and ad-hoc fee-spike analysis.",
+    "Restrict client users to only their own client hierarchy."
+  ]
+}
+

@@ -1,0 +1,5 @@
+card_type_code,card_type_name,display_order
+DEBIT,Debit,1
+CREDIT_STANDARD,Credit Standard,2
+REWARDS,Rewards Credit,3
+CORPORATE,Corporate Card,4
